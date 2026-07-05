@@ -1,6 +1,6 @@
 # Awesome Deep Learning reading list from Ilya Sutskever
 
-## arXiv
+### arXiv
 
 * [A Tutorial Introduction to the Minimum Description Length Principle](https://arxiv.org/abs/math/0406077) - Peter Grunwald.
 * [A simple neural network module for relational reasoning](https://arxiv.org/abs/1706.01427) - Adam Santoro, et al.
@@ -21,13 +21,13 @@
 * [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361) - Jared Kaplan, et al.
 * [Variational Lossy Autoencoder](https://arxiv.org/abs/1611.02731) - Xi Chen, et al.
 
-## Research
+### Research
 
 * [ImageNet Classification with Deep Convolutional Neural Networks](https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks) - Alex Krizhevsky, et al.
 * [Keeping Neural Networks Simple by Minimizing the Description Length of the Weights](https://dl.acm.org/doi/10.1145/168304.168306) - Geoffrey E. Hinton and Drew van Camp.
 * [Kolmogorov Complexity and Algorithmic Randomness](https://math.uchicago.edu/~may/REU2013/REUPapers/Steinitz.pdf) - A.Shen, V. A. Uspensky, and N. Vereshchagin.
 
-## Blogs
+### Blogs
 
 * [Machine Super Intelligence](https://www.youtube.com/watch?v=tFgJHzliy94) - Shane Legg.
 * [The Annotated Transformer](https://nlp.seas.harvard.edu/annotated-transformer/) - Sasha Rush, et al.
@@ -35,7 +35,7 @@
 * [The Unreasonable Effectiveness of Recurrent Neural Networks](https://karpathy.github.io/2015/05/21/rnn-effectiveness/) - Andrej Karpathy.
 * [Understanding LSTM Networks](https://colah.github.io/posts/2015-08-Understanding-LSTMs/) - Christopher Olah.
 
-## Courses
+### Courses
 
 * [CS231n: Convolutional Neural Networks for Visual Recognition](https://cs231n.stanford.edu/)
 
